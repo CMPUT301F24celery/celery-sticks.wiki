@@ -1,14 +1,14 @@
-Welcome to the celery-sticks wiki!
+# Welcome to the celery-sticks wiki!
 
-**Team Members**
+### Team Members
 
-|       Name      |    Github   |   CCID   |
-| --------------- | ----------- | -------- |
-| Sevryn Robinson |   sevrynUA  |  sevryn  |
-| Jeremy Lauckner | Lauckner101 | jlauckne |
-|    Amy Hoang    |    aamyh    |  achoang |
-|  Brittany Green |  bgreen0202 |  bgreen  |
-| Jared Granoski  |  Jgranoski  | jgranosk | 
-|  Brayden Tober  |  S1rBrayden |  btober  |
+|       Name       |     Github     |   CCID    |
+| ---------------- | -------------- | --------- |
+| Amy Hoang        | aamyh          | achoang   |
+| Brayden Tober    | S1rBrayden     | btober    |
+| Brittany Green   | bgreen0202     | bgreen    |
+| Jared Granoski   | Jgranoski      | jgranosk  |
+| Jeremy Lauckner  | Lauckner101    | jlauckne  |
+| Sevryn Robinson  | sevrynUA       | sevryn    |
 
-**Project Part 2 Deliverables**
+### Project Part 2 Deliverables
