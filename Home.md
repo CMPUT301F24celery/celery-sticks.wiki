@@ -1,6 +1,6 @@
 Welcome to the celery-sticks wiki!
 
-Team Members
+**Team Members**
 
 |       Name      |    Github   |   CCID   |
 | --------------- | ----------- | -------- |
@@ -10,3 +10,5 @@ Team Members
 |  Brittany Green |  bgreen0202 |  bgreen  |
 | Jared Granoski  |  Jgranoski  | jgranosk | 
 |  Brayden Tober  |  S1rBrayden |  btober  |
+
+**Project Part 2 Deliverables**
