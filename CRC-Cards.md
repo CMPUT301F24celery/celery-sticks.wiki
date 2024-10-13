@@ -23,6 +23,9 @@
 | --- | ---: |
 | Shows a list of entrants on waitlist | Entrant |
 | Shows where entrants are joining the waitlist from | Geolocation |
+| | QRCodeScanner |
+
+
 
 
 
