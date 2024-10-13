@@ -15,13 +15,16 @@
 | Ability to edit profile | Profile |
 | Sign up and leave events waitlist | Waitlist |
 | Ability to receive notifications | Notifications |
+| Ability to confirm event invitation | |
 | ... | ... |
 
 ## Waitlist 
 | Responsibilities | Collaborators |
 | --- | ---: |
 | Shows a list of entrants on waitlist | Entrant |
-| ... | |
+| Shows where entrants are joining the waitlist from | Geolocation |
+
+
 
 
 
