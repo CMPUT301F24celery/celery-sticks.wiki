@@ -15,7 +15,7 @@
 | Ability to edit profile | Profile |
 | Sign up and leave events waitlist | Waitlist |
 | Ability to receive notifications | Notifications |
-| Ability to confirm event invitation | |
+| Ability to confirm and deny event invitation | |
 | ... | ... |
 
 ## Waitlist 
