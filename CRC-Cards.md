@@ -134,8 +134,7 @@
 | --- | ---: |
 | Displays map where entrants joined the waitlist from | Geolocation |
 | | Event |
-| | Waitlist |
-| | Entrant | 
+| | Waitlist | 
 
 ## Login
 | Responsibilities | Collaborators |
