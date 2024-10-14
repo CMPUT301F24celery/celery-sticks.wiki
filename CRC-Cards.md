@@ -136,3 +136,11 @@
 | Display a map of entrants geo information | Geolocation |
 | | Event |
 | | Waitlist | 
+
+## Login
+| Responsibilities | Collaborators |
+| --- | ---: |
+| Display a login form | MainActivity |
+| Allows users to select role(s) | Entrant |
+| Accept and validate user input | Organizer |
+| Facilitate validated users to the appropriate page based on role | Admin |
