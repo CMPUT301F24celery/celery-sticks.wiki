@@ -3,12 +3,15 @@
 ## MainActivity
 | Responsibilities | Collaborators |
 | --- | ---: |
-|  |  |
+| Manages navigation within the app and the main user interface | Profile |
+| Handles user sessions | Entrant |
+| Displays appropriate pages based on user roles | Organizer |
+| | Admin |
 
 ## Profile
 | Responsibilities | Collaborators |
 | --- | ---: |
-| Contain and display user information based on role | Entrant |
+| Contain and display personal information | Entrant |
 | Generate a profile picture from entrants profile name | Organizer |
 | Manage profile picture upload and deletion for entrants | Admin |
 | | Images |
@@ -21,7 +24,7 @@
 | Sign up and leave events waitlist | Waitlist |
 | Ability to receive notifications | Notifications |
 | Ability to confirm and deny event invitation | |
-| ... | ... |
+|  |  |
 
 ## Organizer
 | Responsibilities | Collaborators |
@@ -125,6 +128,7 @@
 | Responsibilities | Collaborators |
 | --- | ---: |
 | Verifies entrant location for event waitlist signup | Entrant |
+| To be recorded | Region |
 |  | Event |
 
 
