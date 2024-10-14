@@ -132,9 +132,10 @@
 ## Map 
 | Responsibilities | Collaborators |
 | --- | ---: |
-| Display a map of entrants geo information | Geolocation |
+| Displays map where entrants joined the waitlist from | Geolocation |
 | | Event |
-| | Waitlist | 
+| | Waitlist |
+| | Entrant | 
 
 ## Login
 | Responsibilities | Collaborators |
