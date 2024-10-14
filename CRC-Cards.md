@@ -127,8 +127,7 @@
 | Responsibilities | Collaborators |
 | --- | ---: |
 | Verifies entrant location for event waitlist signup | Entrant |
-| To be recorded based on event geolocation settings | Region |
-|  | Event |
+| To be recorded based on event geolocation settings | Event |
 
 ## Map 
 | Responsibilities | Collaborators |
