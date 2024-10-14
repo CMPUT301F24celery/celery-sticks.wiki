@@ -136,4 +136,3 @@
 | Display a map of entrants geo information | Geolocation |
 | | Event |
 | | Waitlist | 
-| | Organizer |
