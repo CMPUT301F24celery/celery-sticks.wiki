@@ -12,4 +12,6 @@
 | Sevryn Robinson  | sevrynUA       | sevryn    |
 
 ### Project Part 2 Deliverables
-*[Object-Oriented Analysis](https://github.com/CMPUT301F24celery/celery-sticks/wiki/CRC-Cards)
+* [Product Backlog](https://github.com/orgs/CMPUT301F24celery/projects/1)
+* [User Interface Mockups and Storyboard Sequences]
+* [Object-Oriented Analysis](https://github.com/CMPUT301F24celery/celery-sticks/wiki/CRC-Cards)
