@@ -8,14 +8,6 @@
 | Displays appropriate pages based on user roles | Organizer |
 | | Admin |
 
-## User
-| Responsibilities | Collaborators |
-| --- | ---: |
-| Store device ID | Entrant |
-| Manage user roles | Organizer | 
-| Provide access to appropriate functionality | Admin |
-| | Profile |
-
 ## Profile
 | Responsibilities | Collaborators |
 | --- | ---: |
@@ -32,7 +24,6 @@
 | Sign up and leave events waitlist | Waitlist |
 | Ability to receive notifications | Notifications |
 | Ability to confirm and deny event invitation | |
-|  |  |
 
 ## Organizer
 | Responsibilities | Collaborators |
@@ -41,7 +32,7 @@
 | Manage facility profile | Waitlist |
 | Upload event images | Images |
 | Generate event QR Codes | QRCodeGenerator |
-| Manage event waitlists | |
+| Manage event waitlists | Profile |
 
 ## Admin
 | Responsibilities | Collaborators |
@@ -81,7 +72,7 @@
 | --- | ---: |
 | Shows a list of entrants on waitlist | Entrant |
 | Shows where entrants are joining the waitlist from (optionally) | Geolocation |
-| | QRCodeScanner |
+| Warns users about geolocation requirements | QRCodeScanner |
 
 ## LotterySystem
 | Responsibilities | Collaborators |
@@ -136,5 +127,13 @@
 | Responsibilities | Collaborators |
 | --- | ---: |
 | Verifies entrant location for event waitlist signup | Entrant |
-| To be recorded | Region |
+| To be recorded based on event geolocation settings | Region |
 |  | Event |
+
+## Map 
+| Responsibilities | Collaborators |
+| --- | ---: |
+| Display a map of entrants geo information | Geolocation |
+| | Event |
+| | Waitlist | 
+| | Organizer |
