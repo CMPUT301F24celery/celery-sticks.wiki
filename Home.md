@@ -12,3 +12,4 @@
 | Sevryn Robinson  | sevrynUA       | sevryn    |
 
 ### Project Part 2 Deliverables
+- https://github.com/CMPUT301F24celery/celery-sticks/wiki/CRC-Cards
