@@ -8,10 +8,18 @@
 | Displays appropriate pages based on user roles | Organizer |
 | | Admin |
 
+## User
+| Responsibilities | Collaborators |
+| --- | ---: |
+| Store device ID | Entrant |
+| Manage user roles | Organizer | 
+| Provide access to appropriate functionality | Admin |
+| | Profile |
+
 ## Profile
 | Responsibilities | Collaborators |
 | --- | ---: |
-| Contain and display personal information | Entrant |
+| Contain and display user information based on roles | Entrant |
 | Generate a profile picture from entrants profile name | Organizer |
 | Manage profile picture upload and deletion for entrants | Admin |
 | | Images |
@@ -60,7 +68,7 @@
 | Responsibilities | Collaborators |
 | --- | ---: |
 | Stores event details | EventDBConnector |
-| Updates event details |  |
+| Updates event details | Event |
 | Deletes event from Firebase Database |  |
 
 ## EventDBConnector
@@ -72,7 +80,7 @@
 | Responsibilities | Collaborators |
 | --- | ---: |
 | Shows a list of entrants on waitlist | Entrant |
-| Shows where entrants are joining the waitlist from | Geolocation |
+| Shows where entrants are joining the waitlist from (optionally) | Geolocation |
 | | QRCodeScanner |
 
 ## LotterySystem
@@ -130,16 +138,3 @@
 | Verifies entrant location for event waitlist signup | Entrant |
 | To be recorded | Region |
 |  | Event |
-
-
-
-
-
-
-
-
-
-
-
-
-
