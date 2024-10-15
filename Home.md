@@ -13,5 +13,5 @@
 
 ### Project Part 2 Deliverables
 * [Product Backlog](https://github.com/orgs/CMPUT301F24celery/projects/1)
-* [User Interface Mockups and Storyboard Sequences]
+* [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24celery/celery-sticks/wiki/User-Interface-Mockup-and-Storyboard)
 * [Object-Oriented Analysis](https://github.com/CMPUT301F24celery/celery-sticks/wiki/CRC-Cards)
