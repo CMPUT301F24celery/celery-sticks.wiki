@@ -15,3 +15,7 @@
 * [Product Backlog](https://github.com/orgs/CMPUT301F24celery/projects/1)
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24celery/celery-sticks/wiki/User-Interface-Mockup-and-Storyboard)
 * [Object-Oriented Analysis](https://github.com/CMPUT301F24celery/celery-sticks/wiki/CRC-Cards)
+
+### Project Part 3 -- Half-Way Checkpoint
+* [UML_Diagram](https://github.com/user-attachments/assets/8ca46dc8-f015-4051-b132-e2b0cfd8f9e9)
+
