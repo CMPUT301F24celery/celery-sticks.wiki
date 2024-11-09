@@ -17,7 +17,7 @@
 * [Object-Oriented Analysis](https://github.com/CMPUT301F24celery/celery-sticks/wiki/CRC-Cards)
 
 ### Project Part 3 -- Half-Way Checkpoint
-* [UML_Diagram](https://github.com/user-attachments/assets/8ca46dc8-f015-4051-b132-e2b0cfd8f9e9)
+* [Product Backlog](https://github.com/orgs/CMPUT301F24celery/projects/1)
 * [User Interface Mockups and Storyboard Sequences [1]](https://github.com/user-attachments/assets/af95f70a-f012-49db-b1b9-92830933a517)
-
+* [UML_Diagram](https://github.com/user-attachments/assets/8ca46dc8-f015-4051-b132-e2b0cfd8f9e9)
 
