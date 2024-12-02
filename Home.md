@@ -21,3 +21,5 @@
 * [User Interface Mockups and Storyboard Sequences [1]](https://github.com/user-attachments/assets/af95f70a-f012-49db-b1b9-92830933a517)
 * [UML_Diagram](https://github.com/user-attachments/assets/8ca46dc8-f015-4051-b132-e2b0cfd8f9e9)
 
+### Project Part 4 -- Final Checkpoint
+* [UML Diagram](https://github.com/user-attachments/assets/61564b50-0ca9-4f2c-b35c-0b7b3a7a46eb)
