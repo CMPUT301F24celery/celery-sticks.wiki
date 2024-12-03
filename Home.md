@@ -24,7 +24,6 @@
 ### Project Part 4 -- Final Checkpoint
 * [Product Backlog](https://github.com/orgs/CMPUT301F24celery/projects/1)
 * [User Interface Mockups and Storyboard Sequences [2]](https://github.com/user-attachments/assets/1a893315-933f-4f35-bca0-22b876ea2fae)
-564b50-0ca9-4f2c-b35c-0b7b3a7a46eb)
 * [UML Diagram [1]](https://github.com/user-attachments/assets/04b3d6c5-ebc4-4175-8fed-6802ec2a9eb6)
 
 
